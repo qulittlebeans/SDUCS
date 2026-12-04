@@ -1,0 +1,538 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|d:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\bookmanagesystem\\bookmanagesystem\\formupdatedpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formupdatedpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formupdatedpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formupdatedpwd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formupdatebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formupdatebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formupdatebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formupdatebook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlookfb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlookfb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlookborrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlookborrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlookborrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlookborrow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formfeedback.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formdiscussion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formdiscussion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formdiscussion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formdiscussion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formborrowbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formaddbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formupdatepwd_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formupdatepwd_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formreturnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formreturnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formmanage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlookuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlookuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlookfb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlookfb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlogon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlogon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formadmin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formupdatepwd_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formupdatepwd_user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formreturnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formreturnbook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlookuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlookuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\bookmanagesystem\\formlogon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B8DA9A8D-03D0-4054-BC48-C0CE9C5B5C78}|BookManageSystem\\BookManageSystem.csproj|solutionrelative:bookmanagesystem\\formlogon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormUpdateBook.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdateBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUpdateBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdateBook.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdateBook.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:53.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FormUpdateBook.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdateBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUpdateBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdateBook.cs",
+              "RelativeToolTip": "BookManageSystem\\FormUpdateBook.cs",
+              "ViewState": "AQIAACIAAAAAAAAAAAAMwDYAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:53.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormUpdatedPwd.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatedPwd.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUpdatedPwd.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatedPwd.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "BookManageSystem\\FormUpdatedPwd.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T07:39:53.461Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormUpdatedPwd.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatedPwd.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUpdatedPwd.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatedPwd.cs",
+              "RelativeToolTip": "BookManageSystem\\FormUpdatedPwd.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAASwC0AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T07:39:53.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormLookFB.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookFB.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLookFB.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookFB.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookFB.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormLookBorrow.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookBorrow.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLookBorrow.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookBorrow.cs",
+              "RelativeToolTip": "BookManageSystem\\FormLookBorrow.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAD4vzYAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FormLookBorrow.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookBorrow.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLookBorrow.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookBorrow.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookBorrow.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.114Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormFeedBack.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormFeedBack.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormFeedBack.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormFeedBack.cs",
+              "RelativeToolTip": "BookManageSystem\\FormFeedBack.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAYwB8AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormFeedBack.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormFeedBack.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormFeedBack.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormFeedBack.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormFeedBack.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormDiscussion.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormDiscussion.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormDiscussion.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormDiscussion.cs",
+              "RelativeToolTip": "BookManageSystem\\FormDiscussion.cs",
+              "ViewState": "AQIAAIUAAAAAAAAAAAAgwJoAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormDiscussion.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormDiscussion.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormDiscussion.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormDiscussion.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormDiscussion.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FormBorrowBook.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormBorrowBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormBorrowBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormBorrowBook.cs",
+              "RelativeToolTip": "BookManageSystem\\FormBorrowBook.cs",
+              "ViewState": "AQIAAFsAAAAAAAAAAAASwGYAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FormBorrowBook.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormBorrowBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormBorrowBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormBorrowBook.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormBorrowBook.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FormAddBook.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAddBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormAddBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAddBook.cs",
+              "RelativeToolTip": "BookManageSystem\\FormAddBook.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAASwEQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FormAddBook.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAddBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormAddBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAddBook.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAddBook.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\Form1.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\Form1.cs",
+              "RelativeToolTip": "BookManageSystem\\Form1.cs",
+              "ViewState": "AQIAAHcAAAAAAAAAAAAMwIkAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\Form1.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FormUser.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUser.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUser.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUser.cs",
+              "RelativeToolTip": "BookManageSystem\\FormUser.cs",
+              "ViewState": "AQIAAEQAAAAAAAAAAAAkwF8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "FormUpdatePwd_User.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatePwd_User.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUpdatePwd_User.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatePwd_User.cs",
+              "RelativeToolTip": "BookManageSystem\\FormUpdatePwd_User.cs",
+              "ViewState": "AQIAACcAAAAAAAAAAAAiwE0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormReturnBook.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormReturnBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormReturnBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormReturnBook.cs",
+              "RelativeToolTip": "BookManageSystem\\FormReturnBook.cs",
+              "ViewState": "AQIAACwAAAAAAAAAAAA3wFEAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormManage.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormManage.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormManage.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormManage.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormManage.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "FormManage.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormManage.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormManage.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormManage.cs",
+              "RelativeToolTip": "BookManageSystem\\FormManage.cs",
+              "ViewState": "AQIAAH8AAAAAAAAAAAAgwBQAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "FormLookUser.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookUser.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLookUser.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookUser.cs",
+              "RelativeToolTip": "BookManageSystem\\FormLookUser.cs",
+              "ViewState": "AQIAAGMAAAAAAAAAAAAcwIcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FormLookFB.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookFB.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLookFB.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookFB.cs",
+              "RelativeToolTip": "BookManageSystem\\FormLookFB.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAUwCwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormLogon.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLogon.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLogon.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLogon.cs",
+              "RelativeToolTip": "BookManageSystem\\FormLogon.cs",
+              "ViewState": "AQIAADMAAAAAAAAAAAAiwFkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "FormAdmin.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormAdmin.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAdmin.cs",
+              "RelativeToolTip": "BookManageSystem\\FormAdmin.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAAD4v2wAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FormAdmin.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAdmin.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormAdmin.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAdmin.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormAdmin.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "FormUser.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUser.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUser.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUser.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUser.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\Class1.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\Class1.cs",
+              "ToolTip": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\Class1.cs",
+              "RelativeToolTip": "BookManageSystem\\Class1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T07:39:54.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FormReturnBook.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormReturnBook.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormReturnBook.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormReturnBook.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormReturnBook.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormUpdatePwd_User.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatePwd_User.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormUpdatePwd_User.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatePwd_User.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormUpdatePwd_User.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "FormLookUser.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookUser.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLookUser.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookUser.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLookUser.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FormLogon.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\zhuomian\\\u5927\u4E8C\u4E0A\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLogon.cs",
+              "RelativeDocumentMoniker": "BookManageSystem\\FormLogon.cs",
+              "ToolTip": "D:\\zhuomian\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLogon.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "..\\..\\..\\\u56FE\u4E66\u9986\u7BA1\u7406\u7CFB\u7EDF\\BookManageSystem\\BookManageSystem\\FormLogon.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2026-03-05T07:39:54.131Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
